@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Control Components: Industrial Switches &amp; Contactors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/components.css">
+<link rel="stylesheet" href="styles/viewport.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/addons/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="app" class="app">
+  <header class="topbar" id="topbar"></header>
+  <main class="deck" id="deck"></main>
+  <footer class="statusbar" id="statusbar"></footer>
+</div>
+<div id="boot" class="boot">
+  <div class="boot-mark" dir="ltr">IEEE SVU</div>
+  <div class="boot-text" dir="rtl">جارِ تحميل نماذج ثلاثية الأبعاد…</div>
+  <div class="boot-bar"><span id="bootFill"></span></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

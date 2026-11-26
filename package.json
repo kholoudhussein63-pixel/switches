@@ -1,0 +1,14 @@
+{
+  "name": "classic-control-components",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive 3D engineering presentation: industrial switches and contactors (IEEE SVU)",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  }
+}

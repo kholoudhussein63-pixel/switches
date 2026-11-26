@@ -1,0 +1,150 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "Cairo", "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif;
+  background: linear-gradient(160deg, #f0f7ff 0%, #e6f2ff 55%, #ffffff 100%);
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+}
+
+canvas {
+  display: block;
+}
+
+[dir="ltr"] {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.mono,
+.tech,
+.terminal-tag,
+.part-code {
+  font-family: "JetBrains Mono", "Consolas", ui-monospace, monospace;
+  letter-spacing: 0.01em;
+}
+
+.muted {
+  color: #64748b;
+}
+
+.strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.hl-copper {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.hl-green {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.hl-red {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.hl-blue {
+  color: #0284c7;
+  font-weight: 700;
+}
+
+.boot {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 14px;
+  justify-items: center;
+  background: #f0f7ff;
+  z-index: 100;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.boot.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.boot-mark {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.32em;
+  color: #0284c7;
+}
+
+.boot-text {
+  font-size: 14px;
+  color: #334155;
+}
+
+.boot-bar {
+  width: 240px;
+  height: 4px;
+  border-radius: 999px;
+  background: #e0edfb;
+  overflow: hidden;
+}
+
+.boot-bar span {
+  display: block;
+  height: 100%;
+  width: 8%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0284c7, #7dd3fc);
+  transition: width 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
