@@ -7,6 +7,7 @@ const COL_GAP = 7;
 const DY_STEPS = [0, -1, 1, -2, 2, -3, 3, -4, 4];
 const DX_STEPS = [0, -1, 1, -2, 2, -3, 3];
 
+
 function candidateSteps() {
   const list = [];
   for (const dy of DY_STEPS) {
@@ -16,6 +17,7 @@ function candidateSteps() {
 }
 
 const CANDIDATES = candidateSteps();
+const SHIFT_STEPS = [0, -1, 1, -2, 2, -3, 3];
 
 export class LabelLayer {
   constructor(host, camera) {
